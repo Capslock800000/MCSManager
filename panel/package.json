@@ -33,7 +33,7 @@
     "koa-body": "^6.0.1",
     "koa-compress": "^5.2.1",
     "koa-mount": "^4.0.0",
-    "koa-session": "^6.2.0",
+    "koa-session": "^7.0.2",
     "koa-static": "^5.0.0",
     "log4js": "^6.4.0",
     "md5": "^2.3.0",
@@ -46,8 +46,8 @@
     "qrcode": "^1.5.3",
     "redis": "^4.5.1",
     "socket.io": "^4.5.3",
-    "socket.io-client": "^4.7.2",
-    "uuid": "^8.3.2"
+    "socket.io-client": "^4.8.3",
+    "uuid": "^14.0.1"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.2",
